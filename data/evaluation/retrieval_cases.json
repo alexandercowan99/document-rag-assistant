@@ -1,0 +1,37 @@
+[
+  {
+    "question": "Replace this with a question answered by the PDF",
+    "expected_source": "BigCat.pdf",
+    "expected_text": "copy a short exact phrase from the relevant passage"
+  },
+  {
+    "question": "Add another answerable question",
+    "expected_source": "BigCat.pdf",
+    "expected_text": "another exact phrase from the relevant passage"
+  },
+  {
+    "question": "Add another answerable question",
+    "expected_source": "BigCat.pdf",
+    "expected_text": "another exact phrase from the relevant passage"
+  },
+  {
+    "question": "Add another answerable question",
+    "expected_source": "BigCat.pdf",
+    "expected_text": "another exact phrase from the relevant passage"
+  },
+  {
+    "question": "Add another answerable question",
+    "expected_source": "BigCat.pdf",
+    "expected_text": "another exact phrase from the relevant passage"
+  },
+  {
+    "question": "Add another answerable question",
+    "expected_source": "BigCat.pdf",
+    "expected_text": "another exact phrase from the relevant passage"
+  },
+  {
+    "question": "Add another answerable question",
+    "expected_source": "BigCat.pdf",
+    "expected_text": "another exact phrase from the relevant passage"
+  }
+]
